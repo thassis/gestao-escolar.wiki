@@ -20,3 +20,4 @@ Observe que as versões atuais sendo usadas são:
 
 Referências:
 - [Dockerize a Django, React, and Postgres application with docker and docker-compose | by Anjal Bam](https://dev.to/anjalbam/dockerize-a-django-react-and-postgres-application-with-docker-and-docker-compose-by-anjal-bam-e0a)
+  - [Github repo](https://github.com/AnjalBam/django-react-postgres-docker)
