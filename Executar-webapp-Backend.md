@@ -7,7 +7,7 @@ cd backend
 ```
 docker build -t backend:latest .
 ```
-- Inicie um novo container, com nome pds-backend_ na porta 8007, a partir da imagem criada anteriormente. O container é automaticamente deletado depois da execução ser finalizada. A aplicação estará disponível no endereço local `127.0.0.1:8007`:
+- Inicie um novo container, com nome _pds-backend_ na porta 8007, a partir da imagem criada anteriormente. O container é automaticamente deletado depois da execução ser finalizada. A aplicação estará disponível no endereço local `127.0.0.1:8007`:
 ```
 docker run --rm -d --name pds-backend -p 8007:8000 backend:latest
 ```
