@@ -1,21 +1,19 @@
 Você pode iniciar instalando os pacotes iniciais dentro de um ambiente de sua preferência (virtualenv, conda, etc)\
 Pacotes necessários:
-- **Django**, the package for the framework.
-- **Django Rest Framework (DRF)**, the framework for Django to build rest APIs.
-- **Django Cors Headers**, a Django app to add CORS headers to the application.
-- **Psycopg2**, PostgreSQL Database adapter for python.
+- **SQLAlchemy**, the library to connect to database
+- **Flask**, the library to build APIs
+- **Psycopg2**, PostgreSQL Database adapter for python
 
 Para instalar através do pip, faça:
-- `pip install django djangorestframework django-cors-headers psycopg2-binary`
+- `pip install SQLAlchemy Flask psycopg2-binary`
 
 Para instalar através do conda, faça:
-- `conda install django djangorestframework django-cors-headers psycopg2-binary`
+- `conda install SQLAlchemy Flask psycopg2-binary`
 
 Observe que as versões atuais sendo usadas são:
 - Python == 3.11.*
-- Django == 4.2.*
-- Django Rest Framework (DRF) == 3.14.*
-- Django Cors Headers == 3.14.*
+- SQLAlchemy == 2.0.13
+- Flask == 2.3.2
 - Psycopg2 == 2.9.3
 
 Referências:
