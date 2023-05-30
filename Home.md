@@ -16,6 +16,11 @@ Para configurar o Frontend:
 - Primeiro, construa os containers do banco de dados, backend e frontend
 ```docker
 docker compose build
+
+# Para rodar apenas o backend, sem frontend
+```docker
+docker compose up --build db backend
+```
 ```
 - Depois de terminar a construção, execute a aplicação
 ```docker
